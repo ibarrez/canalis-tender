@@ -1,6 +1,6 @@
-# Informe del radar — 02/12/2026
+# Informe del radar — 03/12/2026
 
-Detecciones de los últimos 7 días: **26**. Top 10 por puntuación:
+Detecciones de los últimos 7 días: **28**. Top 10 por puntuación:
 
 1. **[65]** Canal de Isabel II — Contrato deobras del proyecto de renovación de la red de saneamiento en el municipio de Zarzalejo. Fase I (PLAN SANEA 2500). CYII 2026/60. · 857.993.720 € · [PLACSP](https://contratos-publicos.comunidad.madrid/contrato-publico/contrato-obras-proyecto-renovacion-red-saneamiento-municipio-zarzalejo-fase-i-plan)
 2. **[61]** Consorcio de Aguas Bilbao Bizkaia — La obra de reposición de la red de abastecimiento en calle Loyola Ander Deuna de Sopela · 184.748 € · [PLACSP](https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766097/es_doc/index.html)
@@ -10,8 +10,8 @@ Detecciones de los últimos 7 días: **26**. Top 10 por puntuación:
 6. **[54]** Alcaldía del Ayuntamiento de Tolox — Servicios para la redacción de proyecto, dirección de obras y coordinación de seguridad y salud para la ejecución de la obra de Restitución de colector de saneamiento, reposición y · 59.504 € · **REDACCIÓN DE PROYECTO** · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wQCQ7ourijYIYE3ZiZ%2BxmQ%3D%3D)
 7. **[53]** SCPSA — Servicios de la Comarca de Pamplona — Abastecimiento a Agorreta (AM273165_01) · 1.065.507 € · [PLACSP](https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261125121442EE027C43)
 8. **[46]** Mancomunidad de los Canales del Taibilla — Servicio de dirección, control y vigilancia de la obras correspondientes al Proyecto de renovación de la red de Vistabella. mejora del abastecimiento a Benejúzar (AC/Varios), cofin · 218.927 € · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1g2%2FKBErx9%2FE6P%2FuLemXRw%3D%3D)
-9. **[45]** Município de Marco de Canaveses — Portugal – Trabajos relacionados con tuberías de distribución de agua – Estação e conduta elevatória e reservatórios de água Maria Gil - Montedeiras, rede de abastecimento de água  · 5.896.776 € · [TED](https://ted.europa.eu/es/notice/-/detail/819120-2026)
-10. **[43]** Consejo de Administración del Centro Intermodal de Logística S.A., S.M.E. — Contrato marco para el mantenimiento de la red de saneamiento en la ZAL Port · 800.000 € · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rMGO0JjsvBKcCF8sV%2BqtYA%3D%3D)
+9. **[43]** Consejo de Administración del Centro Intermodal de Logística S.A., S.M.E. — Contrato marco para el mantenimiento de la red de saneamiento en la ZAL Port · 800.000 € · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rMGO0JjsvBKcCF8sV%2BqtYA%3D%3D)
+10. **[43]** Pleno del Ayuntamiento de Baztan — Obra de pavimentación y renovación de redes en Ziga T.M. de Baztan · 1.151.617 € · [PLACSP](https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=26112908431563486D31)
 
 ## Adjudicaciones de la semana
 
