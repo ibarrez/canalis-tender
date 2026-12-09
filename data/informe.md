@@ -1,4 +1,4 @@
-# Informe del radar — 08/12/2026
+# Informe del radar — 09/12/2026
 
 Detecciones de los últimos 7 días: **31**. Top 10 por puntuación:
 
