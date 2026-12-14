@@ -1,15 +1,17 @@
-# Informe del radar — 11/12/2026
+# Informe del radar — 14/12/2026
 
-Detecciones de los últimos 7 días: **17**. Top 10 por puntuación:
+Detecciones de los últimos 7 días: **22**. Top 10 por puntuación:
 
 1. **[48]** Águas da Região de Aveiro (AdRA) — Portugal – Trabajos sanitarios – CP/2026/33_DEGA - Empreitada de "Águas Residuais Centro de Vagos/Estádio - Vagos" · 727.000 € · [TED](https://ted.europa.eu/es/notice/-/detail/847630-2026)
 2. **[45]** Município de Marco de Canaveses — Portugal – Trabajos relacionados con tuberías de distribución de agua – Estação e conduta elevatória e reservatórios de água Maria Gil - Montedeiras, rede de abastecimento de água  · 5.896.776 € · [TED](https://ted.europa.eu/es/notice/-/detail/847979-2026)
-3. **[41]** Entidad Pública Empresarial Local Centros de Arte, Cultura y Turismo de Lanzarote — Obra de nueva EBAR y tubería de impulsión en la Casa-Museo del Campesino, financiada con fondos FDCAN · 256.855 € · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7CqMYqBi1i5xseVhcqrkhw%3D%3D)
-4. **[41]** Alcalde del Ayuntamiento Las Pedrosas — Cerramiento exterior y cubrición del depósito de agua y Desglosado n.º 3 del Proyecto de renovación de la red de abastecimiento en el municipio de Las Pedrosas. · 233.442 € · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=x4BA7Lw7%2FiDyoM4us5k4vw%3D%3D)
-5. **[40]** Gerencia de Aigües de Cullera S.A. — Obras de renovación parcial de la red de abastecimiento del Dosel · 141.131 € · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kdhsUF4cUmY2wEhQbcAqug%3D%3D)
-6. **[40]** Consejería de Fomento, Vivienda, Ordenación del Territorio y Medio Ambiente de la Comunidad Autónoma de Cantabria — Obras de la red separativa de alcantarillado en La Junquera en las proximidades de la EBAR de MARE. · 70.863 € · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=F6Q5V6AXOIT%2Fa9DgO%2BoYKQ%3D%3D)
-7. **[39]** Alcaldía del Ayuntamiento de Castellfort — Ejecución de obras para la instalación de "Red de abastecimiento y saneamiento en zona pallises" · 54.998 € · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qL1ztfYy6fbLIx6q1oPaMg%3D%3D)
-8. **[39]** Pleno del Ayuntamiento de Alaraz — Obras de Urbanización Básica en Calle Alba. Sustitución de Red de Abastecimiento y Saneamiento y Pavimentación · 68.231 € · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Emaz%2Fg59twlWhbmkna2nXQ%3D%3D)
+3. **[42]** Alcaldía del Ayuntamiento de Busot — Ejecución de red de saneamiento en urbanización Plá Lloma en Busot · 612.373 € · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kr8Abq68WkbyoM4us5k4vw%3D%3D)
+4. **[42]** Alcaldia del Ayuntamiento de la Frontera — Actuaciones en la red de saneamiento tramo Merese en el término municipal de La Frontera · 560.824 € · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QFORkE3LMxqP66GS%2BONYvQ%3D%3D)
+5. **[41]** Entidad Pública Empresarial Local Centros de Arte, Cultura y Turismo de Lanzarote — Obra de nueva EBAR y tubería de impulsión en la Casa-Museo del Campesino, financiada con fondos FDCAN · 256.855 € · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7CqMYqBi1i5xseVhcqrkhw%3D%3D)
+6. **[41]** Alcalde del Ayuntamiento Las Pedrosas — Cerramiento exterior y cubrición del depósito de agua y Desglosado n.º 3 del Proyecto de renovación de la red de abastecimiento en el municipio de Las Pedrosas. · 233.442 € · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=x4BA7Lw7%2FiDyoM4us5k4vw%3D%3D)
+7. **[41]** Junta de Gobierno del Ayuntamiento de Benidorm — Contrato de obra de ejecución del proyecto de instalación de colector de aguas residuales y renovación de la red de agua potable en el camí de L'Ermita de Sanç · 287.946 € · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=N6cJqueq5LM%2Bk2oCbDosIw%3D%3D)
+8. **[40]** Gerencia de Aigües de Cullera S.A. — Obras de renovación parcial de la red de abastecimiento del Dosel · 141.131 € · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kdhsUF4cUmY2wEhQbcAqug%3D%3D)
+9. **[40]** Consejería de Fomento, Vivienda, Ordenación del Territorio y Medio Ambiente de la Comunidad Autónoma de Cantabria — Obras de la red separativa de alcantarillado en La Junquera en las proximidades de la EBAR de MARE. · 70.863 € · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=F6Q5V6AXOIT%2Fa9DgO%2BoYKQ%3D%3D)
+10. **[40]** Alcalde del Ayuntamiento de Ricla — Obras para la renovación de la red de abastecimiento y saneamiento del polígono industrial La Noria en Ricla (Zaragoza) · 94.459 € · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UntMB8ATnipWhbmkna2nXQ%3D%3D)
 
 ## Adjudicaciones de la semana
 
