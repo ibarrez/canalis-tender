@@ -1,6 +1,6 @@
-# Informe del radar — 31/12/2026
+# Informe del radar — 01/01/2027
 
-Detecciones de los últimos 7 días: **52**. Top 10 por puntuación:
+Detecciones de los últimos 7 días: **55**. Top 10 por puntuación:
 
 1. **[78]** ACUAES — Servicios de Asistencia Técnica para la elaboración del Estudio de Alternativas, los Estudios Ambientales y la redacción de los Proyectos Constructivos de Mejora del Saneamiento y  · 1.540.137 € · **REDACCIÓN DE PROYECTO** · [PLACSP](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZJR%2BbPWfW6trhBlEHQFSKA%3D%3D)
 2. **[78]** ACUAES — España – Servicios de diseño técnico para la construcción de obras de ingeniería civil – Servicios de Asistencia Técnica para la elaboración del Estudio de Alternativas, los Estudi · 1.540.137 € · **REDACCIÓN DE PROYECTO** · [TED](https://ted.europa.eu/es/notice/-/detail/906483-2026)
@@ -16,6 +16,7 @@ Detecciones de los últimos 7 días: **52**. Top 10 por puntuación:
 ## Adjudicaciones de la semana
 
 - **PETROLAM INFRAESTRUCTURAS, S.L.** (13 ofertas): Ente Público Empresarial Augas de Galicia: AUG-2023-0078:Obra de mejora del sistema de saneamiento de Burela. Fase I. Nuevo colector general de Burela. Burela (Lugo). Actuación cofina (https://www.contratosdegalicia.gal/licitacion?N=820053)
+- **AQLARA INFRAESTRUCTURAS S.A.U.** (2 ofertas): Ajuntament de Sant Feliu de Guíxols: El objeto del presente contrato es la prestación del servicio de mantenimiento, conservación, inspección y limpieza de la red de alcantarill (https://contractaciopublica.cat/ca/detall-publicacio/6d8b7d9f-f3b1-48bc-889b-e6e04bacaf5e/300984082)
 - **ANTIS OBRA CIVIL, S.L** por 190.469 EUR (1 ofertas): Junta de Gobierno del Ayuntamiento de Albelda de Iregua: sectorización y mejoras de la red contraincendios y calidad del agua de la red de abastecimiento de Albelda de Iregua Fase 1 (https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=49q7%2FwYIgnm9Hd5zqvq9cg%3D%3D)
 - **adjudicatario no consta**: Presidencia de la Diputación Provincial de Sevilla: Obras de ejecución de la "Mejora de la red de saneamiento y EDAR en la Barriada del Cerro del Hierro en San Nicolás del Puerto" (https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zeAJ7oclYZQZDGvgaZEVxQ%3D%3D)
 - **TRABAJOS SALENSE, S.L** por 103.853 EUR (7 ofertas): Consejo de Administración de la Empresa Municipal de Aguas de Gijón SA: Obras de renovación de redes de abastecimiento y saneamiento en el entorno de la Iglesia de Los Capuchinos (Gijón). (https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ovL5IL%2F7SLh6nTs9LZ9RhQ%3D%3D)
